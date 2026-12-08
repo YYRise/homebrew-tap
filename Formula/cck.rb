@@ -1,7 +1,6 @@
 class Cck < Formula
   desc "Browse, search, resume and delete local Claude Code sessions"
   homepage "https://github.com/YYRise/cc-toolkit"
-  version "0.1.6"
   license "MIT"
 
   on_macos do
