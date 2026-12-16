@@ -5,23 +5,23 @@ class Cck < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/YYRise/cc-toolkit/releases/download/v0.1.11/cck-v0.1.11-aarch64-apple-darwin.tar.gz"
-      sha256 "991ea71954e1ddaa22f7241f902b0bccb3b3191b4263602b299878b876f1dd59"
+      url "https://github.com/YYRise/cc-toolkit/releases/download/v0.2.0/cck-v0.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d5adf22556564b4d9edf1fcc996b21b4d9f1bea9139c0e2f56388a58577a9986"
     end
     on_intel do
-      url "https://github.com/YYRise/cc-toolkit/releases/download/v0.1.11/cck-v0.1.11-x86_64-apple-darwin.tar.gz"
-      sha256 "bf288eb639123dad34aca592394854e06bb2bd75cb978adfaba7bf1f7d4d031a"
+      url "https://github.com/YYRise/cc-toolkit/releases/download/v0.2.0/cck-v0.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "fd4f3c5826f3ac0c17d904757fc00a1fd531e6ad44067bf1f6b7a9778e2cf0c2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/YYRise/cc-toolkit/releases/download/v0.1.11/cck-v0.1.11-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d4bc0e3376bc6327df38f1027bc02bb7a71f80a4f38d07eae72c86dc8c3a5380"
+      url "https://github.com/YYRise/cc-toolkit/releases/download/v0.2.0/cck-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "d0e2115ca3bacc449664333b1430e7a6a5712e4cfa77a8d5821c3b6a4a56440f"
     end
     on_intel do
-      url "https://github.com/YYRise/cc-toolkit/releases/download/v0.1.11/cck-v0.1.11-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "910bcf5e19051e8fdcca08c4efc1571c6a7d78fe873251f9ffcb7f8529d16c2f"
+      url "https://github.com/YYRise/cc-toolkit/releases/download/v0.2.0/cck-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "b4c5c68d2540f6901ceb71ea212f0f6cdc43538fce288d5cf6c73757aadc2daf"
     end
   end
 
